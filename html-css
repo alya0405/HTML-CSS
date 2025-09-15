@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Demo CSS Unik</title>
+  <style>
+    /* ===== Background ===== */
+    body {
+      background: linear-gradient(135deg, #f9f9f9, #d6f5d6);
+      font-family: 'Courier New', monospace;
+      font-size: 16px;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ===== Heading ===== */
+    h1 {
+      background: teal;
+      color: #fff;
+      text-align: center;
+      padding: 20px 0;
+      border-bottom: 5px solid #004d4d;
+      letter-spacing: 2px;
+    }
+    h2 {
+      color: #006600;
+      margin-left: 15px;
+      text-transform: uppercase;
+      border-left: 4px solid #009900;
+      padding-left: 10px;
+    }
+
+    /* ===== Paragraphs ===== */
+    p {
+      margin: 15px 20px;
+      line-height: 1.8;
+      text-align: justify;
+    }
+    p span {
+      background-color: yellow;
+      font-weight: bold;
+    }
+    p.note {
+      font-style: italic;
+      font-variant: small-caps;
+      font-weight: bold;
+      background: #e0ffe0;
+      padding: 10px;
+      border-radius: 8px;
+      border: 2px solid green;
+    }
+
+    /* ===== Lists ===== */
+    ul.dash {
+      list-style-type: none;
+      margin-left: 20px;
+      padding-left: 0;
+    }
+    ul.dash li::before {
+      content: "— ";
+      color: darkred;
+    }
+    ol.num {
+      list-style-type: decimal-leading-zero;
+      margin-left: 30px;
+    }
+
+    /* ===== Links ===== */
+    a:link, a:visited {
+      color: darkorange;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      color: darkred;
+      text-decoration: underline wavy;
+    }
+    a:active {
+      color: black;
+    }
+
+    /* ===== Table ===== */
+    table {
+      width: 85%;
+      margin: 25px auto;
+      border-collapse: collapse;
+      background: #f0fff0;
+    }
+    th, td {
+      border: 2px solid #00cc00;
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background: #00cc00;
+      color: #fff;
+      font-size: 16px;
+    }
+
+    /* ===== Box Model ===== */
+    .box {
+      width: 350px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #ffffcc;
+      border: 4px double #ff9900;
+      outline: 3px dotted #6666ff;
+      text-align: center;
+    }
+
+    /* ===== Button Example ===== */
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #009900;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      margin: 10px 0;
+      transition: background 0.3s;
+    }
+    .btn:hover {
+      background: #006600;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Demo CSS Unik</h1>
+
+  <p>Ini adalah contoh <span>pemformatan teks unik</span> menggunakan CSS modern.</p>
+  <p class="note">Paragraf ini menggunakan font styling khusus dengan background dan border.</p>
+
+  <h2>Contoh List</h2>
+  <ul class="dash">
+    <li>Item pertama</li>
+    <li>Item kedua</li>
+    <li>Item ketiga</li>
+  </ul>
+
+  <ol class="num">
+    <li>Pertama</li>
+    <li>Kedua</li>
+    <li>Ketiga</li>
+  </ol>
+
+  <h2>Contoh Link</h2>
+  <p><a href="#">Klik tautan ini</a> untuk efek link berbeda.</p>
+
+  <h2>Contoh Tabel</h2>
+  <table>
+    <tr>
+      <th>Perusahaan</th><th>Kota</th><th>Telp</th>
+    </tr>
+    <tr>
+      <td>aila</td><td>Medan</td><td>061-111</td>
+    </tr>
+    <tr>
+      <td>alya</td><td>takengon</td><td>0341-222</td>
+    </tr>
+  </table>
+
+  <h2>Contoh Box Model</h2>
+  <div class="box">
+    Contoh kotak dengan padding, border, margin, dan outline.
+  </div>
+
+  <h2>Contoh Tombol</h2>
+  <a href="#" class="btn">Tombol Klik</a>
+
+</body>
+</html>
